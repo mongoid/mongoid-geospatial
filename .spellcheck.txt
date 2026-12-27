@@ -29,6 +29,7 @@ de
 Defaultable
 demongoize
 demongoizes
+Dependabot
 distanceField
 distanceMultiplier
 emacs
@@ -124,6 +125,7 @@ RuboCop
 Rubocop
 rubocop
 RubyGems
+SHAs
 SimpleCov
 SimpleFeatures
 spaTial
