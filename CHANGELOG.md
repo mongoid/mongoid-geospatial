@@ -1,5 +1,7 @@
 ## 7.5.1 (Next)
 
+* [#86](https://github.com/mongoid/mongoid-geospatial/pull/86): Pin GitHub Actions to commit SHAs, and have Dependabot update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#86](https://github.com/mongoid/mongoid-geospatial/pull/86): Upgrade ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ## 7.5.0 (2026/11/24)
